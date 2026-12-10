@@ -1,0 +1,181 @@
+/* ==========================================================================
+   Skeleton stylesheet: every class used in index.html, all empty.
+   Naming: BEM-ish (block__element--modifier).
+   ========================================================================== */
+
+
+/* Tokens (colours, type, spacing): fill in later
+   ========================================================================== */
+:root {
+}
+
+
+/* Base
+   ========================================================================== */
+.page {
+}
+
+.container {
+}
+
+.skip-link {
+}
+
+.section {
+}
+
+.section__title {
+}
+
+
+/* Buttons
+   ========================================================================== */
+.button {
+}
+
+.button--primary {
+}
+
+
+/* Header
+   ========================================================================== */
+.site-header {
+}
+
+.site-header__inner {
+}
+
+.site-header__name {
+}
+
+
+/* Main
+   ========================================================================== */
+.site-main {
+}
+
+
+/* Hero
+   ========================================================================== */
+.hero {
+}
+
+.hero__inner {
+}
+
+.hero__title {
+}
+
+.hero__subtitle {
+}
+
+.hero__cta {
+}
+
+
+/* About
+   ========================================================================== */
+.about {
+}
+
+.about__inner {
+}
+
+.about__title {
+}
+
+.about__figure {
+}
+
+.about__image {
+}
+
+.about__body {
+}
+
+.about__text {
+}
+
+
+/* Talks
+   ========================================================================== */
+.talks {
+}
+
+.talks__inner {
+}
+
+.talks__title {
+}
+
+.talks__list {
+}
+
+.talks__item {
+}
+
+.talks__item-title {
+}
+
+.talks__item-text {
+}
+
+
+/* Booking
+   ========================================================================== */
+.booking {
+}
+
+.booking__inner {
+}
+
+.booking__title {
+}
+
+.booking__text {
+}
+
+
+/* Contact
+   ========================================================================== */
+.contact {
+}
+
+.contact__inner {
+}
+
+.contact__title {
+}
+
+.contact__text {
+}
+
+.contact__cta {
+}
+
+
+/* Footer
+   ========================================================================== */
+.site-footer {
+}
+
+.site-footer__inner {
+}
+
+.site-footer__copy {
+}
+
+.site-footer__links {
+}
+
+.site-footer__item {
+}
+
+.site-footer__link {
+}
+
+
+/* Accessibility: add later
+   ========================================================================== */
+/* @media (prefers-reduced-motion: reduce) { } */
+/* :focus-visible { } */
